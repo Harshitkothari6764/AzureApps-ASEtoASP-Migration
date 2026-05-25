@@ -1,4 +1,4 @@
-Azure + Terraform - Migrating App Services from ASE to ASP based hosting plans
+**Azure + Terraform - Migrating App Services from ASE to ASP based hosting plans**
 
 Production + DR region =  24 Webapps, 18 Traffic Managers
 Pre-Production (4 environments) = 28 Webapps, 20 Traffic Managers
